@@ -1,0 +1,23 @@
+[package]
+name = "zaxy-memory"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Rust twin of Zaxy's Eventloom append/event-chain core: hash-chained, cross-process-safe memory writes that any Zaxy reader (checkout, verify) accepts byte-for-byte."
+
+[lib]
+name = "zaxy_memory"
+path = "src/lib.rs"
+
+[[bin]]
+name = "zaxy-memory"
+path = "src/bin/zaxy_memory.rs"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+libc.workspace = true
+regex.workspace = true
